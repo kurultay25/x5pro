@@ -12,4 +12,5 @@ This project is a Flutter application that uses the `webview_flutter` package to
 
 ## Current Task
 
-*   **Update URL:** The user provided new code to load a specific website in the WebView.
+*   **Display a Website:** The user wants to display a website instead of the default counter app. The code has been updated to use `webview_flutter` to load the specified URL.
+
